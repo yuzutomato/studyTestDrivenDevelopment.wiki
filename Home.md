@@ -1,10 +1,10 @@
 Welcome to the studyTestDrivenDevelopment wiki!
 
-# 第1章 仮実装
+# 第1部 仮実装
 
 ## TODOリスト
 - [ ] $5 + 10CHF = $10 （レートが2:1の場合）
-- [ ] **$5 * 2 = $10**
+- [x] **$5 * 2 = $10**
 - [ ] amountをprivateにする
 - [ ] Dollarの副作用をどうする？
 - [ ] Moneyの丸め処理どうする？
