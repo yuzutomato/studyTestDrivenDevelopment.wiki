@@ -10,6 +10,8 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - [ ] Moneyの丸め処理どうする？
 - [ ] equals()
 - [ ] hashCode()
+- [ ] nullとの等価性比較
+- [ ] 他のオブジェクトとの等価性比較
 
 ## 読書メモ
 - TDDの戦略
