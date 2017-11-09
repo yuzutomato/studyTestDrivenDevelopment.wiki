@@ -8,6 +8,8 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - [ ] amountをprivateにする
 - [x] Dollarの副作用をどうする？
 - [ ] Moneyの丸め処理どうする？
+- [ ] equals()
+- [ ] hashCode()
 
 ## 読書メモ
 - TDDの戦略
