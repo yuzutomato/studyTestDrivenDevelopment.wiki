@@ -16,7 +16,7 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - [ ] DollarとFrancの重複
 - [x] equalsの一般化
 - [ ] timesの一般化
-- [ ] FrancとDollarの比較
+- [x] FrancとDollarの比較
 
 ## 読書メモ
 - TDDの戦略
