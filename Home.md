@@ -17,6 +17,8 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - [x] equalsの一般化
 - [ ] timesの一般化
 - [x] FrancとDollarの比較
+- [ ] 通貨の概念
+- [ ] testFrancMultiplicationを削除する？
 
 ## 読書メモ
 - TDDの戦略
