@@ -17,7 +17,7 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - [x] equalsの一般化
 - [ ] timesの一般化
 - [x] FrancとDollarの比較
-- [ ] 通貨の概念
+- [x] 通貨の概念
 - [ ] testFrancMultiplicationを削除する？
 
 ## 読書メモ
@@ -28,3 +28,5 @@ Welcome to the studyTestDrivenDevelopment wiki!
 
 - TDDのリスクについて。正しくないテストが2つ以上あれば、実装の正しさは保証できない（間違っていても気づけない）。
 - 一方で、そのようなリスクを受け入れることで、テストコードとプロダクトコードの結合度を下げることができる。
+- 重複したクラスの処理は、差分をFactory Method側、すなわち呼び出し側に移動することで近づける。
+- 同じになったところで処理を親クラスに引き上げる。
