@@ -5,6 +5,7 @@ Welcome to the studyTestDrivenDevelopment wiki!
 ## 新TODOリスト
 - [ ] $5 + 10CHF = $10 （レートが2:1の場合）
 - [ ] $5 + $5 = $10
+- [ ] $5 + $5 がMoneyを返す
 
 ## TODOリスト
 - [ ] $5 + 10CHF = $10 （レートが2:1の場合）
