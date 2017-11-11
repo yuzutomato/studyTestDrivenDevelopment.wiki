@@ -15,7 +15,7 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - [x] 5CHF * 2 = 10CHF
 - [ ] DollarとFrancの重複
 - [x] equalsの一般化
-- [ ] timesの一般化
+- [x] timesの一般化
 - [x] FrancとDollarの比較
 - [x] 通貨の概念
 - [ ] testFrancMultiplicationを削除する？
@@ -30,3 +30,4 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - 一方で、そのようなリスクを受け入れることで、テストコードとプロダクトコードの結合度を下げることができる。
 - 重複したクラスの処理は、差分をFactory Method側、すなわち呼び出し側に移動することで近づける。
 - 同じになったところで処理を親クラスに引き上げる。
+- 実験はテストを実行することで行う。レッドになったら原因を特定してからグリーンまで戻る。
