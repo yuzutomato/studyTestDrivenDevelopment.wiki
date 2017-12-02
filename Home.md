@@ -10,7 +10,7 @@ Welcome to the studyTestDrivenDevelopment wiki!
 - [x] Moneyを変換して換算を行う
 - [x] Reduce(Bank, String)
 - [x] Sum.plus
-- [ ] Expression.times
+- [x] Expression.times
 
 ## TODOリスト
 - [ ] $5 + 10CHF = $10 （レートが2:1の場合）
