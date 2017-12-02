@@ -5,7 +5,7 @@ Welcome to the studyTestDrivenDevelopment wiki!
 ## 新TODOリスト
 - [x] $5 + 10CHF = $10 （レートが2:1の場合）
 - [x] $5 + $5 = $10
-- [ ] $5 + $5 がMoneyを返す
+- [x] ~~$5 + $5 がMoneyを返す~~→明快な実装を思いつかない。実験の結果上手く実装できないので破棄。
 - [x] Bank.reduce(Money)
 - [x] Moneyを変換して換算を行う
 - [x] Reduce(Bank, String)
